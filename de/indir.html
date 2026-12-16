@@ -152,7 +152,7 @@
 
 <section class="page-hero">
     <div class="container narrow center reveal">
-        <span class="eyebrow">Download · Version 2.5.1</span>
+        <span class="eyebrow">Download · Version 2.6.0</span>
         <h1>ModelPC VM herunterladen</h1>
         <p class="lead">Wähle die Version für den Prozessor deines Macs. Nicht sicher? Apple-Menü → Über diesen Mac.</p>
     </div>
@@ -164,16 +164,16 @@
                 <span class="os-detected">Dein System</span>
                 <h3>macOS · Apple Silicon</h3>
                 <p class="muted">M1, M2, M3, M4 und neuer</p>
-                <p class="file-meta"><code>ModelPC-VM-2.5.1.dmg</code> · Universal</p>
-                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.5.1/ModelPC-VM-2.5.1.dmg" data-download="ModelPC-VM-2.5.1.dmg">
+                <p class="file-meta"><code>ModelPC-VM-2.6.0.dmg</code> · Universal</p>
+                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.0/ModelPC-VM-2.6.0.dmg" data-download="ModelPC-VM-2.6.0.dmg">
                     <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Für Apple Silicon laden                </a>
             </article>
                     <article class="download-card reveal" data-os="mac-intel">
                 <span class="os-detected">Dein System</span>
                 <h3>macOS · Intel</h3>
                 <p class="muted">Macs mit Intel-Prozessor</p>
-                <p class="file-meta"><code>ModelPC-VM-2.5.1.dmg</code> · Universal</p>
-                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.5.1/ModelPC-VM-2.5.1.dmg" data-download="ModelPC-VM-2.5.1.dmg">
+                <p class="file-meta"><code>ModelPC-VM-2.6.0.dmg</code> · Universal</p>
+                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.0/ModelPC-VM-2.6.0.dmg" data-download="ModelPC-VM-2.6.0.dmg">
                     <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Für Intel laden                </a>
             </article>
                 <article class="download-card download-soon reveal" id="windows" data-os="windows">
@@ -205,15 +205,36 @@
 
         <div class="release-filter reveal" role="search">
             <input type="search" placeholder="Versionen oder Änderungen suchen…" aria-label="Versionen suchen" data-release-search>
-            <span class="muted" data-release-count>5 Versionen</span>
+            <span class="muted" data-release-count>6 Versionen</span>
         </div>
 
         <ul class="release-list">
                             <li class="release reveal" data-release>
                     <div class="release-head">
                         <div class="release-title">
+                            <strong>v2.6.0</strong>
+                            <span class="tag tag-new">Neueste</span>                            <span class="muted release-meta"><time datetime="2026-12-16">16. Dezember 2026</time> · 9 MB</span>
+                        </div>
+                        <div class="release-actions">
+                                                            <a class="btn btn-ghost btn-sm" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.0/ModelPC-VM-2.6.0.dmg"
+                                   data-download="ModelPC-VM-2.6.0.dmg">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Apple Silicon                                </a>
+                                                            <a class="btn btn-ghost btn-sm" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.0/ModelPC-VM-2.6.0.dmg"
+                                   data-download="ModelPC-VM-2.6.0.dmg">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Intel                                </a>
+                                                    </div>
+                    </div>
+                    <details class="release-notes" open>
+                        <summary>Änderungen (4) <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+                        <ul>
+                            <li>SteamOS-Unterstützung (experimentell): Valves offizielles SteamOS-3.8-Image ist im Download-Katalog und im Assistenten für neue VMs</li><li>SteamOS benötigt QEMU, und die Emulation ist auf Apple Silicon langsam. Eine vollständige Installation wurde noch nicht getestet; Spielmodus und Spiele werden nicht unterstützt</li><li>Komprimierte Disk-Images (.zip, .bz2, .gz) werden nach dem Download automatisch entpackt</li><li>Rohe Disk-Images (.img) werden erkannt, die Prozessorarchitektur wird aus der Datei selbst gelesen</li>                        </ul>
+                    </details>
+                </li>
+                            <li class="release reveal" data-release>
+                    <div class="release-head">
+                        <div class="release-title">
                             <strong>v2.5.1</strong>
-                            <span class="tag tag-new">Neueste</span>                            <span class="muted release-meta"><time datetime="2026-11-22">22. November 2026</time> · 9 MB</span>
+                                                        <span class="muted release-meta"><time datetime="2026-11-22">22. November 2026</time> · 9 MB</span>
                         </div>
                         <div class="release-actions">
                                                             <a class="btn btn-ghost btn-sm" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.5.1/ModelPC-VM-2.5.1.dmg"
@@ -224,7 +245,7 @@
                                     <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Intel                                </a>
                                                     </div>
                     </div>
-                    <details class="release-notes" open>
+                    <details class="release-notes" >
                         <summary>Änderungen (2) <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
                         <ul>
                             <li>Die Installation von Windows 11 x64 bricht nicht mehr mit „Dieser PC kann Windows 11 nicht ausführen“ ab: TPM-, Secure-Boot- und CPU-Prüfung werden automatisch übersprungen</li><li>Das Setup überspringt die Seiten „Jetzt installieren“ und „Upgrade / Benutzerdefiniert“; Produktschlüssel, Edition und Datenträger werden wie gewohnt abgefragt</li>                        </ul>
@@ -361,7 +382,7 @@
     </div>
     <div class="container footer-bottom">
         <span>© 2026 ModelPC VM. Alle Rechte vorbehalten.</span>
-        <span>Version 2.5.1</span>
+        <span>Version 2.6.0</span>
     </div>
 </footer>
 
