@@ -4,7 +4,7 @@
 
 **Türkçe** · [English](README.en.md) · [Dansk](README.da.md)
 
-Apple Silicon Mac'lerde Linux, Windows 11 ARM ve macOS sanal makineleri oluşturup çalıştırmak için yazılmış, SwiftUI tabanlı bir sanal makine yöneticisi. Apple'ın yerleşik **Virtualization.framework**'ünü kullanır; ayrı bir hipervizör veya çekirdek uzantısı gerektirmez.
+Apple Silicon Mac'lerde Linux, Windows 11 ARM ve macOS sanal makineleri oluşturup çalıştırmak için yazılmış, SwiftUI tabanlı bir sanal makine yöneticisi. Apple'ın yerleşik **Virtualization.framework**'ünü kullanır; ayrı bir hipervizör veya çekirdek uzantısı gerektirmez. Intel/AMD (x86/x64) sistemler ise QEMU emülasyonuyla çalıştırılabilir.
 
 ---
 
@@ -28,7 +28,7 @@ https://modelpc.github.io/ModelPC-VM/index.html
 **ISO kitaplığı**
 - Yerel ISO'ları kaydetme ve VM'lere takma/çıkarma
 - Dahili ISO indirici
-- ARM64 olmayan (x64/amd64) ISO'ları başlatmadan önce tespit edip uyarma
+- Kurulum kalıbının mimarisini dosyanın içinden okuma; ARM64 sistemleri yerel olarak, x86/x64 sistemleri QEMU ile çalıştırma
 - ISO takılı değilse kitaplıktan uygun bir ARM64 ISO'yu otomatik bulma
 
 **Görüntü ve konsol**
@@ -59,7 +59,7 @@ https://modelpc.github.io/ModelPC-VM/index.html
 | Donanım | Apple Silicon (M serisi) Mac |
 | macOS | 26.6 veya üzeri (proje dağıtım hedefi) |
 | Xcode | 27 |
-| Konuk işletim sistemleri | **ARM64 / AArch64** sürümler (ör. Ubuntu 24.04 ARM64, Windows 11 ARM). x64 ISO'lar Apple Silicon'da çalışmaz. |
+| Konuk işletim sistemleri | **ARM64 / AArch64** sürümler (ör. Ubuntu 24.04 ARM64, Windows 11 ARM) yerel hızda çalışır. Intel/AMD (x86/x64) sürümler (Windows 7–11, Windows Server, x86 Linux, deneysel olarak SteamOS) QEMU emülasyonuyla çalışır; bunun için QEMU gerekir (`brew install qemu`). |
 
 ---
 
@@ -129,7 +129,8 @@ ModelPC VM/
 ## Bilinen sınırlamalar
 
 - **Bellek ve CPU üst sınırı:** Ana makineyi korumak için VM'e verilen RAM, 8 GB'lık Mac'lerde 3 GB ile, daha büyük Mac'lerde fiziksel belleğin yarısıyla sınırlanır. vCPU sayısı da ana makinedeki çekirdeklerin yarısını geçmez. Windows 11 en az 4 GB RAM istediği için 8 GB'lık Mac'lerde kurulum yavaş olabilir veya başlamayabilir.
-- **Yalnızca ARM64 konuklar:** x86/x64 işletim sistemleri emüle edilmez.
+- **x86/x64 konuklar yavaştır:** Bu sistemler yazılım emülasyonuyla, QEMU'nun kendi penceresinde çalışır (Windows 10 kurulumu 1–2 saat sürebilir). Mümkünse ARM64 sürümünü tercih edin.
+- **SteamOS deneyseldir:** Tam kurulum henüz sınanmadı; Oyun Modu ve oyunlar desteklenmez.
 - **Otomatik ekran yeniden boyutlandırma** Linux ve Windows konuklarında kapalıdır; görüntü pencereye ölçeklenir.
 
 ---
@@ -139,7 +140,7 @@ ModelPC VM/
 | Belirti | Çözüm |
 |---|---|
 | "Diskinde işletim sistemi yok ve ISO takılı değil" | VM ayarlarından bir ARM64 ISO takın. |
-| "Architecture mismatch" hatası | ISO x64/amd64 sürümü; ARM64 sürümünü indirin. |
+| "Architecture mismatch" hatası | ISO x64/amd64 sürümü. Uyarıdaki **x86 emülasyonuyla başlat (QEMU)** düğmesini kullanın ya da daha hızlı olan ARM64 sürümünü indirin. |
 | Kurulumdan sonra VM tekrar ISO'dan açılıyor | Konsoldaki **ISO** menüsünden ISO'yu çıkarın. |
 | VM UEFI ekranında kalıyor | Konsoldaki **NVRAM** düğmesiyle EFI değişkenlerini sıfırlayın. |
 | Köprülü ağ çalışmıyor | `com.apple.vm.networking` yetkisi gerekir; yoksa NAT kullanılır. |

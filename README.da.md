@@ -4,7 +4,7 @@
 
 [Türkçe](README.md) · [English](README.en.md) · **Dansk**
 
-En SwiftUI-baseret administrator til virtuelle maskiner, der opretter og kører Linux-, Windows 11 ARM- og macOS-maskiner på Mac-computere med Apple Silicon. Den bruger Apples indbyggede **Virtualization.framework**, så der kræves hverken separat hypervisor eller kerneudvidelse.
+En SwiftUI-baseret administrator til virtuelle maskiner, der opretter og kører Linux-, Windows 11 ARM- og macOS-maskiner på Mac-computere med Apple Silicon. Den bruger Apples indbyggede **Virtualization.framework**, så der kræves hverken separat hypervisor eller kerneudvidelse. Intel/AMD-systemer (x86/x64) kan køres med QEMU-emulering.
 
 ---
 
@@ -28,7 +28,7 @@ https://modelpc.github.io/ModelPC-VM/index.html
 **ISO-bibliotek**
 - Registrér lokale ISO-filer, og tilslut/skub dem ud på VM'er
 - Indbygget ISO-downloader
-- Registrerer ISO-filer, der ikke er ARM64 (x64/amd64), og advarer før opstart
+- Læser installationsfilens arkitektur direkte fra filen; ARM64-systemer kører nativt, x86/x64-systemer kører med QEMU
 - Finder automatisk en passende ARM64-ISO i biblioteket, hvis ingen er tilsluttet
 
 **Skærm og konsol**
@@ -59,7 +59,7 @@ https://modelpc.github.io/ModelPC-VM/index.html
 | Hardware | Mac med Apple Silicon (M-serien) |
 | macOS | 26.6 eller nyere (projektets deployment target) |
 | Xcode | 27 |
-| Gæstestyresystemer | **ARM64 / AArch64**-versioner (f.eks. Ubuntu 24.04 ARM64, Windows 11 ARM). x64-ISO-filer kører ikke på Apple Silicon. |
+| Gæstestyresystemer | **ARM64 / AArch64**-versioner (f.eks. Ubuntu 24.04 ARM64, Windows 11 ARM) kører med native hastighed. Intel/AMD-versioner (x86/x64) som Windows 7–11, Windows Server, x86-Linux og (eksperimentelt) SteamOS kører med QEMU-emulering; det kræver QEMU (`brew install qemu`). |
 
 ---
 
@@ -129,7 +129,8 @@ ModelPC VM/
 ## Kendte begrænsninger
 
 - **Loft over hukommelse og CPU:** For at beskytte værtsmaskinen begrænses en VM's RAM til 3 GB på Mac-computere med 8 GB og til halvdelen af den fysiske hukommelse på større maskiner. Antallet af vCPU'er overstiger aldrig halvdelen af værtens kerner. Windows 11 kræver mindst 4 GB RAM, så på Mac-computere med 8 GB kan installationen være langsom eller slet ikke starte.
-- **Kun ARM64-gæster:** x86/x64-styresystemer emuleres ikke.
+- **x86/x64-gæster er langsomme:** De kører med softwareemulering i QEMU's eget vindue (en Windows 10-installation kan tage 1–2 timer). Vælg helst en ARM64-version, hvis den findes.
+- **SteamOS er eksperimentel:** En fuld installation er endnu ikke testet; spiltilstand og spil understøttes ikke.
 - **Automatisk skærmtilpasning** er slået fra for Linux- og Windows-gæster; billedet skaleres i stedet til vinduet.
 
 ---
@@ -139,7 +140,7 @@ ModelPC VM/
 | Symptom | Løsning |
 |---|---|
 | "Intet styresystem på disken og ingen ISO tilsluttet" | Tilslut en ARM64-ISO i VM'ens indstillinger. |
-| Fejlen "Architecture mismatch" | ISO-filen er en x64/amd64-version; hent ARM64-versionen. |
+| Fejlen "Architecture mismatch" | ISO-filen er en x64/amd64-version. Brug knappen **Kør med x86-emulering (QEMU)** i advarslen, eller hent den hurtigere ARM64-version. |
 | VM'en starter fra ISO'en igen efter installationen | Skub ISO-filen ud fra menuen **ISO** i konsollen. |
 | VM'en sidder fast på UEFI-skærmen | Nulstil EFI-variablerne med knappen **NVRAM** i konsollen. |
 | Brokoblet netværk virker ikke | Det kræver tilladelsen `com.apple.vm.networking`; ellers bruges NAT. |

@@ -4,7 +4,7 @@
 
 [Türkçe](README.md) · **English** · [Dansk](README.da.md)
 
-A SwiftUI virtual machine manager for creating and running Linux, Windows 11 ARM and macOS virtual machines on Apple Silicon Macs. It uses Apple's built-in **Virtualization.framework**, so no separate hypervisor or kernel extension is needed.
+A SwiftUI virtual machine manager for creating and running Linux, Windows 11 ARM and macOS virtual machines on Apple Silicon Macs. It uses Apple's built-in **Virtualization.framework**, so no separate hypervisor or kernel extension is needed. Intel/AMD (x86/x64) systems can run through QEMU emulation.
 
 
 ---
@@ -29,7 +29,7 @@ https://modelpc.github.io/ModelPC-VM/index.html
 **ISO library**
 - Register local ISOs and attach/eject them on VMs
 - Built-in ISO downloader
-- Detects non-ARM64 (x64/amd64) ISOs and warns before booting
+- Reads the installation image's architecture from the file itself; ARM64 systems run natively, x86/x64 systems run with QEMU
 - Automatically finds a matching ARM64 ISO in the library when none is attached
 
 **Display and console**
@@ -60,7 +60,7 @@ https://modelpc.github.io/ModelPC-VM/index.html
 | Hardware | Apple Silicon (M-series) Mac |
 | macOS | 26.6 or later (project deployment target) |
 | Xcode | 27 |
-| Guest operating systems | **ARM64 / AArch64** builds (e.g. Ubuntu 24.04 ARM64, Windows 11 ARM). x64 ISOs do not run on Apple Silicon. |
+| Guest operating systems | **ARM64 / AArch64** builds (e.g. Ubuntu 24.04 ARM64, Windows 11 ARM) run at native speed. Intel/AMD (x86/x64) builds (Windows 7–11, Windows Server, x86 Linux, experimentally SteamOS) run through QEMU emulation, which needs QEMU (`brew install qemu`). |
 
 ---
 
@@ -130,7 +130,8 @@ ModelPC VM/
 ## Known limitations
 
 - **Memory and CPU caps:** To protect the host, VM RAM is capped at 3 GB on 8 GB Macs and at half of physical memory on larger Macs. vCPUs never exceed half of the host's cores. Windows 11 needs at least 4 GB of RAM, so on 8 GB Macs installation may be slow or fail to start.
-- **ARM64 guests only:** x86/x64 operating systems are not emulated.
+- **x86/x64 guests are slow:** They run under software emulation in QEMU's own window (a Windows 10 install can take 1–2 hours). Prefer an ARM64 build when there is one.
+- **SteamOS is experimental:** A full installation has not been tested yet; Game Mode and games are not supported.
 - **Automatic display resizing** is off for Linux and Windows guests; the picture is scaled to the window instead.
 
 ---
@@ -140,7 +141,7 @@ ModelPC VM/
 | Symptom | Fix |
 |---|---|
 | "No operating system on the disk and no ISO attached" | Attach an ARM64 ISO in the VM settings. |
-| "Architecture mismatch" error | The ISO is an x64/amd64 build; download the ARM64 build. |
+| "Architecture mismatch" error | The ISO is an x64/amd64 build. Use the **Run with x86 emulation (QEMU)** button in the alert, or download the faster ARM64 build. |
 | VM boots from the ISO again after installation | Eject the ISO from the **ISO** menu in the console. |
 | VM is stuck at the UEFI screen | Reset the EFI variables with the **NVRAM** button in the console. |
 | Bridged networking doesn't work | It needs the `com.apple.vm.networking` entitlement; NAT is used otherwise. |
