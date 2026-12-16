@@ -152,7 +152,7 @@
 
 <section class="page-hero">
     <div class="container narrow center reveal">
-        <span class="eyebrow">Download · Version 2.6.0</span>
+        <span class="eyebrow">Download · Version 2.6.1</span>
         <h1>Download ModelPC VM</h1>
         <p class="lead">Choose the version that matches your Mac’s processor. Not sure? Apple menu → About This Mac.</p>
     </div>
@@ -164,16 +164,16 @@
                 <span class="os-detected">Your system</span>
                 <h3>macOS · Apple Silicon</h3>
                 <p class="muted">M1, M2, M3, M4 and later</p>
-                <p class="file-meta"><code>ModelPC-VM-2.6.0.dmg</code> · Universal</p>
-                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.0/ModelPC-VM-2.6.0.dmg" data-download="ModelPC-VM-2.6.0.dmg">
+                <p class="file-meta"><code>ModelPC-VM-2.6.1.dmg</code> · Universal</p>
+                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.1/ModelPC-VM-2.6.1.dmg" data-download="ModelPC-VM-2.6.1.dmg">
                     <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Download for Apple Silicon                </a>
             </article>
                     <article class="download-card reveal" data-os="mac-intel">
                 <span class="os-detected">Your system</span>
                 <h3>macOS · Intel</h3>
                 <p class="muted">Macs with Intel processors</p>
-                <p class="file-meta"><code>ModelPC-VM-2.6.0.dmg</code> · Universal</p>
-                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.0/ModelPC-VM-2.6.0.dmg" data-download="ModelPC-VM-2.6.0.dmg">
+                <p class="file-meta"><code>ModelPC-VM-2.6.1.dmg</code> · Universal</p>
+                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.1/ModelPC-VM-2.6.1.dmg" data-download="ModelPC-VM-2.6.1.dmg">
                     <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Download for Intel                </a>
             </article>
                 <article class="download-card download-soon reveal" id="windows" data-os="windows">
@@ -205,15 +205,36 @@
 
         <div class="release-filter reveal" role="search">
             <input type="search" placeholder="Search versions or changes…" aria-label="Search versions" data-release-search>
-            <span class="muted" data-release-count>6 versions</span>
+            <span class="muted" data-release-count>7 versions</span>
         </div>
 
         <ul class="release-list">
                             <li class="release reveal" data-release>
                     <div class="release-head">
                         <div class="release-title">
-                            <strong>v2.6.0</strong>
+                            <strong>v2.6.1</strong>
                             <span class="tag tag-new">Latest</span>                            <span class="muted release-meta"><time datetime="2026-12-16">December 16, 2026</time> · 9 MB</span>
+                        </div>
+                        <div class="release-actions">
+                                                            <a class="btn btn-ghost btn-sm" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.1/ModelPC-VM-2.6.1.dmg"
+                                   data-download="ModelPC-VM-2.6.1.dmg">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Apple Silicon                                </a>
+                                                            <a class="btn btn-ghost btn-sm" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.1/ModelPC-VM-2.6.1.dmg"
+                                   data-download="ModelPC-VM-2.6.1.dmg">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Intel                                </a>
+                                                    </div>
+                    </div>
+                    <details class="release-notes" open>
+                        <summary>Changes (3) <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+                        <ul>
+                            <li>SteamOS fix: in 2.6.0 the downloaded SteamOS image could not be unpacked and was deleted; it now unpacks correctly</li><li>The FAQ and alerts explain how to run Intel/AMD (x86_64) images with QEMU</li><li>Virtual machines that already run under QEMU no longer show a needless architecture warning</li>                        </ul>
+                    </details>
+                </li>
+                            <li class="release reveal" data-release>
+                    <div class="release-head">
+                        <div class="release-title">
+                            <strong>v2.6.0</strong>
+                                                        <span class="muted release-meta"><time datetime="2026-12-16">December 16, 2026</time> · 9 MB</span>
                         </div>
                         <div class="release-actions">
                                                             <a class="btn btn-ghost btn-sm" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.0/ModelPC-VM-2.6.0.dmg"
@@ -224,7 +245,7 @@
                                     <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Intel                                </a>
                                                     </div>
                     </div>
-                    <details class="release-notes" open>
+                    <details class="release-notes" >
                         <summary>Changes (4) <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
                         <ul>
                             <li>SteamOS support (experimental): Valve’s official SteamOS 3.8 image is in the download catalog and the new VM wizard</li><li>SteamOS needs QEMU, and emulation is slow on Apple Silicon. A full installation has not been tested yet; Game Mode and games are not supported</li><li>Compressed disk images (.zip, .bz2, .gz) are unpacked automatically after downloading</li><li>Raw disk images (.img) are recognized, and their processor architecture is read from inside the file</li>                        </ul>
@@ -382,7 +403,7 @@
     </div>
     <div class="container footer-bottom">
         <span>© 2026 ModelPC VM. All rights reserved.</span>
-        <span>Version 2.6.0</span>
+        <span>Version 2.6.1</span>
     </div>
 </footer>
 
