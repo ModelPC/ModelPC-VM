@@ -165,7 +165,7 @@
 
 <section class="page-hero">
     <div class="container narrow center reveal">
-        <span class="eyebrow">İndir · Sürüm 2.6.1</span>
+        <span class="eyebrow">İndir · Sürüm 2.6.2</span>
         <h1>ModelPC VM uygulamasını indirin</h1>
         <p class="lead">Mac’inizin işlemcisine uygun sürümü seçin. Emin değilseniz: Apple menüsü → Bu Mac Hakkında.</p>
     </div>
@@ -177,16 +177,16 @@
                 <span class="os-detected">Sisteminiz</span>
                 <h3>macOS · Apple Silicon</h3>
                 <p class="muted">M1, M2, M3, M4 ve sonrası</p>
-                <p class="file-meta"><code>ModelPC-VM-2.6.1.dmg</code> · Universal</p>
-                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.1/ModelPC-VM-2.6.1.dmg" data-download="ModelPC-VM-2.6.1.dmg">
+                <p class="file-meta"><code>ModelPC-VM-2.6.2.dmg</code> · Universal</p>
+                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.2/ModelPC-VM-2.6.2.dmg" data-download="ModelPC-VM-2.6.2.dmg">
                     <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Apple Silicon için indir                </a>
             </article>
                     <article class="download-card reveal" data-os="mac-intel">
                 <span class="os-detected">Sisteminiz</span>
                 <h3>macOS · Intel</h3>
                 <p class="muted">Intel işlemcili Mac’ler</p>
-                <p class="file-meta"><code>ModelPC-VM-2.6.1.dmg</code> · Universal</p>
-                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.1/ModelPC-VM-2.6.1.dmg" data-download="ModelPC-VM-2.6.1.dmg">
+                <p class="file-meta"><code>ModelPC-VM-2.6.2.dmg</code> · Universal</p>
+                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.2/ModelPC-VM-2.6.2.dmg" data-download="ModelPC-VM-2.6.2.dmg">
                     <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Intel için indir                </a>
             </article>
                 <article class="download-card download-soon reveal" id="windows" data-os="windows">
@@ -218,15 +218,36 @@
 
         <div class="release-filter reveal" role="search">
             <input type="search" placeholder="Sürüm veya değişiklik ara…" aria-label="Sürüm ara" data-release-search>
-            <span class="muted" data-release-count>7 sürüm</span>
+            <span class="muted" data-release-count>8 sürüm</span>
         </div>
 
         <ul class="release-list">
                             <li class="release reveal" data-release>
                     <div class="release-head">
                         <div class="release-title">
-                            <strong>v2.6.1</strong>
+                            <strong>v2.6.2</strong>
                             <span class="tag tag-new">Son sürüm</span>                            <span class="muted release-meta"><time datetime="2026-12-16">16 Aralık 2026</time> · 9 MB</span>
+                        </div>
+                        <div class="release-actions">
+                                                            <a class="btn btn-ghost btn-sm" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.2/ModelPC-VM-2.6.2.dmg"
+                                   data-download="ModelPC-VM-2.6.2.dmg">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Apple Silicon                                </a>
+                                                            <a class="btn btn-ghost btn-sm" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.2/ModelPC-VM-2.6.2.dmg"
+                                   data-download="ModelPC-VM-2.6.2.dmg">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Intel                                </a>
+                                                    </div>
+                    </div>
+                    <details class="release-notes" open>
+                        <summary>Değişiklikler (4) <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+                        <ul>
+                            <li>Önyükleme ekranı: sanal makine başlatılırken sanal disk, kurulum imajı (ISO) veya Intel/AMD makinelerde önyükleme menüsü seçilebiliyor</li><li>IP adresi: Ağ bölümü, Ubuntu gibi Linux konukların ve QEMU ile çalışan makinelerin adresini artık gösteriyor</li><li>Port yönlendirme artık QEMU ile çalışan Intel/AMD makinelerde de çalışıyor</li><li>Port yönlendirme kuralları uygulama yeniden açıldığında artık silinmiyor</li>                        </ul>
+                    </details>
+                </li>
+                            <li class="release reveal" data-release>
+                    <div class="release-head">
+                        <div class="release-title">
+                            <strong>v2.6.1</strong>
+                                                        <span class="muted release-meta"><time datetime="2026-12-16">16 Aralık 2026</time> · 9 MB</span>
                         </div>
                         <div class="release-actions">
                                                             <a class="btn btn-ghost btn-sm" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.1/ModelPC-VM-2.6.1.dmg"
@@ -237,7 +258,7 @@
                                     <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Intel                                </a>
                                                     </div>
                     </div>
-                    <details class="release-notes" open>
+                    <details class="release-notes" >
                         <summary>Değişiklikler (3) <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
                         <ul>
                             <li>SteamOS düzeltmesi: 2.6.0’da indirilen SteamOS imajı açılamıyor ve siliniyordu; artık doğru şekilde açılıyor</li><li>SSS ve uyarılar, Intel/AMD (x86_64) kalıplarının QEMU ile nasıl çalıştırılacağını anlatıyor</li><li>Zaten QEMU ile çalışan sanal makinelerde gereksiz mimari uyarısı gösterilmiyor</li>                        </ul>
@@ -416,7 +437,7 @@
     </div>
     <div class="container footer-bottom">
         <span>© 2026 ModelPC VM. Tüm hakları saklıdır.</span>
-        <span>Sürüm 2.6.1</span>
+        <span>Sürüm 2.6.2</span>
     </div>
 </footer>
 

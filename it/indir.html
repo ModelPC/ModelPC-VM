@@ -152,7 +152,7 @@
 
 <section class="page-hero">
     <div class="container narrow center reveal">
-        <span class="eyebrow">Scarica · Versione 2.6.1</span>
+        <span class="eyebrow">Scarica · Versione 2.6.2</span>
         <h1>Scarica ModelPC VM</h1>
         <p class="lead">Scegli la versione adatta al processore del tuo Mac. Non sei sicuro? Menu Apple → Informazioni su questo Mac.</p>
     </div>
@@ -164,16 +164,16 @@
                 <span class="os-detected">Il tuo sistema</span>
                 <h3>macOS · Apple Silicon</h3>
                 <p class="muted">M1, M2, M3, M4 e successivi</p>
-                <p class="file-meta"><code>ModelPC-VM-2.6.1.dmg</code> · Universal</p>
-                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.1/ModelPC-VM-2.6.1.dmg" data-download="ModelPC-VM-2.6.1.dmg">
+                <p class="file-meta"><code>ModelPC-VM-2.6.2.dmg</code> · Universal</p>
+                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.2/ModelPC-VM-2.6.2.dmg" data-download="ModelPC-VM-2.6.2.dmg">
                     <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Scarica per Apple Silicon                </a>
             </article>
                     <article class="download-card reveal" data-os="mac-intel">
                 <span class="os-detected">Il tuo sistema</span>
                 <h3>macOS · Intel</h3>
                 <p class="muted">Mac con processore Intel</p>
-                <p class="file-meta"><code>ModelPC-VM-2.6.1.dmg</code> · Universal</p>
-                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.1/ModelPC-VM-2.6.1.dmg" data-download="ModelPC-VM-2.6.1.dmg">
+                <p class="file-meta"><code>ModelPC-VM-2.6.2.dmg</code> · Universal</p>
+                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.2/ModelPC-VM-2.6.2.dmg" data-download="ModelPC-VM-2.6.2.dmg">
                     <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Scarica per Intel                </a>
             </article>
                 <article class="download-card download-soon reveal" id="windows" data-os="windows">
@@ -205,15 +205,36 @@
 
         <div class="release-filter reveal" role="search">
             <input type="search" placeholder="Cerca versioni o modifiche…" aria-label="Cerca versioni" data-release-search>
-            <span class="muted" data-release-count>7 versioni</span>
+            <span class="muted" data-release-count>8 versioni</span>
         </div>
 
         <ul class="release-list">
                             <li class="release reveal" data-release>
                     <div class="release-head">
                         <div class="release-title">
-                            <strong>v2.6.1</strong>
+                            <strong>v2.6.2</strong>
                             <span class="tag tag-new">Più recente</span>                            <span class="muted release-meta"><time datetime="2026-12-16">16 dicembre 2026</time> · 9 MB</span>
+                        </div>
+                        <div class="release-actions">
+                                                            <a class="btn btn-ghost btn-sm" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.2/ModelPC-VM-2.6.2.dmg"
+                                   data-download="ModelPC-VM-2.6.2.dmg">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Apple Silicon                                </a>
+                                                            <a class="btn btn-ghost btn-sm" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.2/ModelPC-VM-2.6.2.dmg"
+                                   data-download="ModelPC-VM-2.6.2.dmg">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Intel                                </a>
+                                                    </div>
+                    </div>
+                    <details class="release-notes" open>
+                        <summary>Modifiche (4) <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+                        <ul>
+                            <li>Schermata di avvio: all’avvio di una macchina virtuale puoi scegliere il disco virtuale, l’immagine di installazione (ISO) o, sulle macchine Intel/AMD, il menu di avvio</li><li>Indirizzo IP: la sezione Rete ora mostra l’indirizzo dei guest Linux come Ubuntu e delle macchine che usano QEMU</li><li>L’inoltro delle porte ora funziona anche per le macchine Intel/AMD che usano QEMU</li><li>Le regole di inoltro delle porte non vengono più cancellate alla riapertura dell’app</li>                        </ul>
+                    </details>
+                </li>
+                            <li class="release reveal" data-release>
+                    <div class="release-head">
+                        <div class="release-title">
+                            <strong>v2.6.1</strong>
+                                                        <span class="muted release-meta"><time datetime="2026-12-16">16 dicembre 2026</time> · 9 MB</span>
                         </div>
                         <div class="release-actions">
                                                             <a class="btn btn-ghost btn-sm" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.1/ModelPC-VM-2.6.1.dmg"
@@ -224,7 +245,7 @@
                                     <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Intel                                </a>
                                                     </div>
                     </div>
-                    <details class="release-notes" open>
+                    <details class="release-notes" >
                         <summary>Modifiche (3) <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
                         <ul>
                             <li>Correzione SteamOS: nella 2.6.0 l’immagine SteamOS scaricata non poteva essere estratta e veniva eliminata; ora viene estratta correttamente</li><li>Le FAQ e gli avvisi spiegano come eseguire immagini Intel/AMD (x86_64) con QEMU</li><li>Le macchine virtuali che usano già QEMU non mostrano più un avviso di architettura superfluo</li>                        </ul>
@@ -403,7 +424,7 @@
     </div>
     <div class="container footer-bottom">
         <span>© 2026 ModelPC VM. Tutti i diritti riservati.</span>
-        <span>Versione 2.6.1</span>
+        <span>Versione 2.6.2</span>
     </div>
 </footer>
 
