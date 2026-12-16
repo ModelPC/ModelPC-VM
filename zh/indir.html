@@ -152,7 +152,7 @@
 
 <section class="page-hero">
     <div class="container narrow center reveal">
-        <span class="eyebrow">下载 · 版本 2.6.2</span>
+        <span class="eyebrow">下载 · 版本 2.6.3</span>
         <h1>下载 ModelPC VM</h1>
         <p class="lead">请选择与你的 Mac 处理器匹配的版本。不确定？请打开苹果菜单 → 关于本机。</p>
     </div>
@@ -164,16 +164,16 @@
                 <span class="os-detected">你的系统</span>
                 <h3>macOS · Apple Silicon</h3>
                 <p class="muted">M1、M2、M3、M4 及更新机型</p>
-                <p class="file-meta"><code>ModelPC-VM-2.6.2.dmg</code> · Universal</p>
-                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.2/ModelPC-VM-2.6.2.dmg" data-download="ModelPC-VM-2.6.2.dmg">
+                <p class="file-meta"><code>ModelPC-VM-2.6.3.dmg</code> · Universal</p>
+                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.3/ModelPC-VM-2.6.3.dmg" data-download="ModelPC-VM-2.6.3.dmg">
                     <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> 下载 Apple Silicon 版                </a>
             </article>
                     <article class="download-card reveal" data-os="mac-intel">
                 <span class="os-detected">你的系统</span>
                 <h3>macOS · Intel</h3>
                 <p class="muted">搭载 Intel 处理器的 Mac</p>
-                <p class="file-meta"><code>ModelPC-VM-2.6.2.dmg</code> · Universal</p>
-                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.2/ModelPC-VM-2.6.2.dmg" data-download="ModelPC-VM-2.6.2.dmg">
+                <p class="file-meta"><code>ModelPC-VM-2.6.3.dmg</code> · Universal</p>
+                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.3/ModelPC-VM-2.6.3.dmg" data-download="ModelPC-VM-2.6.3.dmg">
                     <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> 下载 Intel 版                </a>
             </article>
                 <article class="download-card download-soon reveal" id="windows" data-os="windows">
@@ -205,15 +205,36 @@
 
         <div class="release-filter reveal" role="search">
             <input type="search" placeholder="搜索版本或更新内容…" aria-label="搜索版本" data-release-search>
-            <span class="muted" data-release-count>共 8 个版本</span>
+            <span class="muted" data-release-count>共 9 个版本</span>
         </div>
 
         <ul class="release-list">
                             <li class="release reveal" data-release>
                     <div class="release-head">
                         <div class="release-title">
-                            <strong>v2.6.2</strong>
+                            <strong>v2.6.3</strong>
                             <span class="tag tag-new">最新</span>                            <span class="muted release-meta"><time datetime="2026-12-16">2026年12月16日</time> · 9 MB</span>
+                        </div>
+                        <div class="release-actions">
+                                                            <a class="btn btn-ghost btn-sm" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.3/ModelPC-VM-2.6.3.dmg"
+                                   data-download="ModelPC-VM-2.6.3.dmg">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Apple Silicon                                </a>
+                                                            <a class="btn btn-ghost btn-sm" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.3/ModelPC-VM-2.6.3.dmg"
+                                   data-download="ModelPC-VM-2.6.3.dmg">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Intel                                </a>
+                                                    </div>
+                    </div>
+                    <details class="release-notes" open>
+                        <summary>更新内容（4） <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+                        <ul>
+                            <li>更多内存：在 8 GB 的 Mac 上，新开关可为虚拟机分配最多 6 GB 内存，而不再限于 3 GB</li><li>应用现在会显示虚拟机实际获得的内存，例如选择 8 GB 时显示 3 GB</li><li>当 Mac 磁盘空间不足以支持额外内存时，应用会发出警告</li><li>重新打开应用后，所选内存容量不再被调低</li>                        </ul>
+                    </details>
+                </li>
+                            <li class="release reveal" data-release>
+                    <div class="release-head">
+                        <div class="release-title">
+                            <strong>v2.6.2</strong>
+                            <span class="muted release-meta"><time datetime="2026-12-16">2026年12月16日</time> · 9 MB</span>
                         </div>
                         <div class="release-actions">
                                                             <a class="btn btn-ghost btn-sm" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.2/ModelPC-VM-2.6.2.dmg"
@@ -224,7 +245,7 @@
                                     <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Intel                                </a>
                                                     </div>
                     </div>
-                    <details class="release-notes" open>
+                    <details class="release-notes" >
                         <summary>更新内容（4） <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
                         <ul>
                             <li>启动界面：启动虚拟机时可选择虚拟磁盘、安装镜像（ISO），Intel/AMD 虚拟机还可选择启动菜单</li><li>IP 地址：网络部分现在会显示 Ubuntu 等 Linux 客户机以及通过 QEMU 运行的虚拟机的地址</li><li>端口转发现在也适用于通过 QEMU 运行的 Intel/AMD 虚拟机</li><li>重新打开应用后，端口转发规则不再被清除</li>                        </ul>
@@ -424,7 +445,7 @@
     </div>
     <div class="container footer-bottom">
         <span>© 2026 ModelPC VM. 保留所有权利。</span>
-        <span>版本 2.6.2</span>
+        <span>版本 2.6.3</span>
     </div>
 </footer>
 

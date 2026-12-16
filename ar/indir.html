@@ -152,7 +152,7 @@
 
 <section class="page-hero">
     <div class="container narrow center reveal">
-        <span class="eyebrow">تنزيل · الإصدار 2.6.2</span>
+        <span class="eyebrow">تنزيل · الإصدار 2.6.3</span>
         <h1>نزّل ModelPC VM</h1>
         <p class="lead">اختر الإصدار المناسب لمعالج جهاز Mac. لست متأكدًا؟ قائمة Apple ← حول هذا الـ Mac.</p>
     </div>
@@ -164,16 +164,16 @@
                 <span class="os-detected">نظامك</span>
                 <h3>macOS · Apple Silicon</h3>
                 <p class="muted">M1 وM2 وM3 وM4 وما بعدها</p>
-                <p class="file-meta"><code>ModelPC-VM-2.6.2.dmg</code> · Universal</p>
-                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.2/ModelPC-VM-2.6.2.dmg" data-download="ModelPC-VM-2.6.2.dmg">
+                <p class="file-meta"><code>ModelPC-VM-2.6.3.dmg</code> · Universal</p>
+                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.3/ModelPC-VM-2.6.3.dmg" data-download="ModelPC-VM-2.6.3.dmg">
                     <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> تنزيل لـ Apple Silicon                </a>
             </article>
                     <article class="download-card reveal" data-os="mac-intel">
                 <span class="os-detected">نظامك</span>
                 <h3>macOS · Intel</h3>
                 <p class="muted">أجهزة Mac بمعالجات Intel</p>
-                <p class="file-meta"><code>ModelPC-VM-2.6.2.dmg</code> · Universal</p>
-                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.2/ModelPC-VM-2.6.2.dmg" data-download="ModelPC-VM-2.6.2.dmg">
+                <p class="file-meta"><code>ModelPC-VM-2.6.3.dmg</code> · Universal</p>
+                <a class="btn btn-ghost btn-block" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.3/ModelPC-VM-2.6.3.dmg" data-download="ModelPC-VM-2.6.3.dmg">
                     <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> تنزيل لـ Intel                </a>
             </article>
                 <article class="download-card download-soon reveal" id="windows" data-os="windows">
@@ -205,15 +205,36 @@
 
         <div class="release-filter reveal" role="search">
             <input type="search" placeholder="ابحث في الإصدارات أو التغييرات…" aria-label="البحث في الإصدارات" data-release-search>
-            <span class="muted" data-release-count>8 إصدارات</span>
+            <span class="muted" data-release-count>9 إصدارات</span>
         </div>
 
         <ul class="release-list">
                             <li class="release reveal" data-release>
                     <div class="release-head">
                         <div class="release-title">
-                            <strong>v2.6.2</strong>
+                            <strong>v2.6.3</strong>
                             <span class="tag tag-new">الأحدث</span>                            <span class="muted release-meta"><time datetime="2026-12-16">١٦ ديسمبر، ٢٠٢٦</time> · 9 MB</span>
+                        </div>
+                        <div class="release-actions">
+                                                            <a class="btn btn-ghost btn-sm" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.3/ModelPC-VM-2.6.3.dmg"
+                                   data-download="ModelPC-VM-2.6.3.dmg">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Apple Silicon                                </a>
+                                                            <a class="btn btn-ghost btn-sm" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.3/ModelPC-VM-2.6.3.dmg"
+                                   data-download="ModelPC-VM-2.6.3.dmg">
+                                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Intel                                </a>
+                                                    </div>
+                    </div>
+                    <details class="release-notes" open>
+                        <summary>التغييرات (4) <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+                        <ul>
+                            <li>ذاكرة أكبر: يتيح مفتاح جديد منح الجهاز حتى 6 جيجابايت على أجهزة Mac بذاكرة 8 جيجابايت بدلًا من 3 جيجابايت</li><li>يعرض التطبيق مقدار الذاكرة التي يحصل عليها الجهاز فعليًا، مثل 3 جيجابايت عند اختيار 8 جيجابايت</li><li>يحذّرك التطبيق عندما لا تكفي المساحة الخالية على قرص Mac للذاكرة الإضافية</li><li>لم يعد مقدار الذاكرة المختار ينخفض عند إعادة فتح التطبيق</li>                        </ul>
+                    </details>
+                </li>
+                            <li class="release reveal" data-release>
+                    <div class="release-head">
+                        <div class="release-title">
+                            <strong>v2.6.2</strong>
+                            <span class="muted release-meta"><time datetime="2026-12-16">١٦ ديسمبر، ٢٠٢٦</time> · 9 MB</span>
                         </div>
                         <div class="release-actions">
                                                             <a class="btn btn-ghost btn-sm" href="https://github.com/ModelPC/ModelPC-VM/releases/download/v2.6.2/ModelPC-VM-2.6.2.dmg"
@@ -224,7 +245,7 @@
                                     <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Intel                                </a>
                                                     </div>
                     </div>
-                    <details class="release-notes" open>
+                    <details class="release-notes" >
                         <summary>التغييرات (4) <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
                         <ul>
                             <li>شاشة الإقلاع: عند تشغيل جهاز افتراضي يمكنك اختيار القرص الافتراضي أو صورة التثبيت (ISO) أو قائمة الإقلاع في أجهزة Intel/AMD</li><li>عنوان IP: يعرض قسم الشبكة الآن عنوان أنظمة Linux الضيفة مثل Ubuntu والأجهزة التي تعمل عبر QEMU</li><li>تعمل إعادة توجيه المنافذ الآن أيضًا مع أجهزة Intel/AMD التي تعمل عبر QEMU</li><li>لم تعد قواعد إعادة توجيه المنافذ تُحذف عند إعادة فتح التطبيق</li>                        </ul>
@@ -424,7 +445,7 @@
     </div>
     <div class="container footer-bottom">
         <span>© 2026 ModelPC VM. جميع الحقوق محفوظة.</span>
-        <span>الإصدار 2.6.2</span>
+        <span>الإصدار 2.6.3</span>
     </div>
 </footer>
 
