@@ -9,7 +9,7 @@ En SwiftUI-baseret administrator til virtuelle maskiner, der opretter og kører 
 ---
 
 Webside 
-https://modelpc.github.io/ModelPC-VM/index.html
+https://vm.model-pc.net
 
 ## Funktioner
 
